@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gato - Mis Mascotas Favoritas</title>
+
+    <!-- ========================================= -->
+    <!-- Enlace al archivo externo de estilos CSS -->
+    <!-- ========================================= -->
+    <link rel="stylesheet" href="..\css\gato.css">
+</head>
+
+<body>
+    <!-- ========================================= -->
+    <!-- 2.1 Sintaxis y selectores de CSS -->
+    <!-- Aquí se aplicarán estilos por etiqueta (h1, p), por clase (.descripcion),
+         y por ID (#principal). -->
+    <!-- ========================================= -->
+    <header id="principal">
+        <h1 class="titulo-animal">Gato</h1>
+    </header>
+
+    <!-- ========================================= -->
+    <!-- 2.2 Colores, fuentes y fondos -->
+    <!-- Esta sección mostrará el uso de color de fondo, fuentes personalizadas
+         y color de texto. -->
+    <!-- ========================================= -->
+    <section class="descripcion">
+        <p>
+            El gato es una mascota muy cariñosa, independiente y juguetona. 
+            Se adapta fácilmente a los espacios pequeños y es un excelente compañero 
+            para quienes disfrutan de la tranquilidad y el cariño de los animales.
+        </p>
+        <img src="..\img\gato.jpg" alt="Gato" class="imagen-animal">
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 2.3 Bordes, márgenes y rellenos -->
+    <!-- Se aplicarán a las imágenes, secciones y tablas mediante CSS -->
+    <!-- ========================================= -->
+    <section class="cuidados">
+        <h2>Cuidados del gato</h2>
+        <!-- ========================================= -->
+        <!-- 2.4 Estilos aplicados a listas -->
+        <!-- Se aplicarán estilos de lista con color, tipo de viñeta o espaciado -->
+        <!-- ========================================= -->
+        <ol>
+            <li>Mantener su arenero siempre limpio.</li>
+            <li>Proporcionar agua fresca todos los días.</li>
+            <li>Alimentarlo con comida balanceada según su edad.</li>
+            <li>Visitar al veterinario periódicamente.</li>
+            <li>Dedicarle tiempo para jugar y mantenerlo activo.</li>
+        </ol>
+    </section>
+
+    <section class="nombres">
+        <h2>Nombres comunes para gatos</h2>
+        <ul>
+            <li>Pelusa</li>
+            <li>Tom</li>
+            <li>Michi</li>
+            <li>Luna</li>
+            <li>Simba</li>
+        </ul>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 2.4 Estilos aplicados a tablas -->
+    <!-- La tabla tendrá bordes, color de fondo alternado y texto centrado -->
+    <!-- ========================================= -->
+    <section class="tabla-razas">
+        <h2>Razas y características</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Raza</th>
+                    <th>Tamaño</th>
+                    <th>Tipo de alimentación</th>
+                    <th>Color de pelaje</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Persa</td>
+                    <td>Mediano a grande</td>
+                    <td>Alimento balanceado seco o húmedo, rico en proteínas</td>
+                    <td>Blanco, gris, dorado o combinado</td>
+                </tr>
+                <tr>
+                    <td>Siamés</td>
+                    <td>Mediano</td>
+                    <td>Pienso de alta calidad, preferiblemente con pollo o pescado</td>
+                    <td>Crema con puntos oscuros en cara, orejas, patas y cola</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 2.5 Clases e identificadores -->
+    <!-- Se utilizan en el header (#principal) y en las secciones (.descripcion, .cuidados, .nombres) -->
+    <!-- ========================================= -->
+
+    <!-- ========================================= -->
+    <!-- 2.6 Diseño responsivo -->
+    <!-- Se manejará desde CSS con media queries para adaptar el contenido -->
+    <!-- ========================================= -->
+    <footer>
+        <p><a href="../index.html" class="volver">Volver a la página principal</a></p>
+    </footer>
+</body>
+</html>

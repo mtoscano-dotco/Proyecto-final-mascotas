@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Mascotas Favoritas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Ícono opcional -->
+    <link rel="icon" href="img/mascotass.jpg">
+</head>
+<body>
+
+    <main>
+
+        <!-- ============================= -->
+        <!--        SECCIÓN LISTA         -->
+        <!-- ============================= -->
+          <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">🐾 Mundo Mascotas</div>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Mascotas</a>
+            <a href="#">Tips</a>
+            <a href="#">Contacto</a>
+        </nav>
+
+        <button class="btn-login">Iniciar Sesión</button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Descubre Mascotas Únicas</h1>
+        <p>Explora información, fotos y cuidados de tus animales favoritos.</p>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL CON CARDS -->
+    <section class="cards-container">
+
+        <div class="card">
+            <img src="img/perro.jpg" alt="Perro">
+            <h3>Perros</h3>
+            <p>Compañeros leales y llenos de energía.</p> 
+        </div> 
+
+        <div class="card">
+            <img src="img/gato.jpg" alt="Gato">
+            <h3>Gatos</h3>
+            <p>Independientes, tiernos y elegantes.</p>
+        </div>
+
+        <div class="card">
+            <img src="img/loro.jpg" alt="Loro">
+            <h3>Loros</h3>
+            <p>Coloridos, inteligentes y divertidos.</p>
+        </div>
+
+    </section>
+
+
+        <!-- ============================= -->
+        <!--         FORMULARIO           -->
+        <!-- ============================= -->
+        <section id="formulario">
+            <h2>Cuéntanos sobre tu mascota</h2>
+
+            <form action="#" method="post" class="form-contacto" id="formMascota">
+                <label for="nombre_mascota">Nombre de la mascota:</label><br>
+                <input type="text" id="nombre_mascota" name="nombre_mascota">
+
+                <br><br>
+                <label for="tipo">Tipo de mascota:</label><br>
+                <select name="tipo" id="tipo">
+                    <option value="perro">Perro</option> 
+                    <option value="gato">Gato</option> 
+                    <option value="loro">Loro</option>
+                </select>
+
+                <br><br>
+                <label for="comentario">¿Qué es lo que más te gusta de tu mascota?</label><br>
+                <textarea id="comentario" rows="4" cols="40"></textarea>
+
+                <br><br>
+                <input type="checkbox" id="suscribir">
+                <label for="suscribir">Suscribirme</label>
+
+                <br><br>
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ============================= -->
+    <!--            FOOTER            -->
+    <!-- ============================= -->
+    <footer class="footer">
+        <p>© 2025 Mis Mascotas Favoritas · Diseño Moderno · Luisa Cerpa</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

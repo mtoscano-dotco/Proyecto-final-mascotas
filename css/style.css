@@ -1,0 +1,322 @@
+/* ========================================= */
+/*  Tipografía y estilo general */
+/* ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+/* ===== NAVBAR =================================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #6633cc, #7b5be6);
+    color: white;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-login {
+    padding: 8px 18px;
+    background: white;
+    color: #5f2eea;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ===== HERO SECTION ============================================= */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(90deg, #7b50e3, #9b66ff);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* ===== CARDS ===================================================== */
+.cards-container {
+   display: flex;
+    gap: 25px;   /* ← SEPARA LAS TARJETAS */
+    justify-content: center;
+}
+
+.card {
+    width: 300px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    overflow: hidden;
+    margin-bottom: 30px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #4b0082;
+}
+
+.card p {
+    margin: 0 15px 20px;
+    color: #555;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f7;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ========================================= */
+/*  ENCABEZADO PRINCIPAL */
+/* ========================================= */
+
+#principal {
+    text-align: center;
+    background: linear-gradient(135deg, #6d28d9, #9f7aea);
+    color: white;
+    padding: 40px 20px;
+    border-radius: 0 0 20px 20px;
+    margin-bottom: 30px;
+}
+
+.titulo {
+    font-size: 2rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* ========================================= */
+/* Tarjetas y secciones */
+/* ========================================= */
+
+section {
+    margin: 30px auto;
+    padding: 25px;
+    width: 85%;
+    max-width: 900px;
+
+    background-color: #fff;
+    border-radius: 15px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform .2s ease;
+}
+
+section:hover {
+    transform: translateY(-2px);
+}
+
+.introduccion {
+    padding: 20px;
+}
+
+/* ========================================= */
+/* Títulos */
+/* ========================================= */
+
+h2 {
+    color: #6d28d9;
+    font-weight: 600;
+    text-align: left;
+    border-left: 5px solid #6d28d9;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* ========================================= */
+/* Imágenes */
+/* ========================================= */
+
+img {
+    border: none;
+    border-radius: 15px;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ========================================= */
+/* Listas y enlaces */
+/* ========================================= */
+
+.lista-mascotas li {
+    margin-bottom: 12px;
+    padding: 8px 12px;
+    background: #f8f7ff;
+    border-left: 4px solid #6d28d9;
+    border-radius: 6px;
+}
+
+a {
+    color: #6d28d9;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+/* ========================================= */
+/* Formularios */
+/* ========================================= */
+
+.form-contacto input,
+.form-contacto select,
+.form-contacto textarea {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    width: 70%;
+    font-size: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: border .3s;
+}
+
+.form-contacto input:focus,
+.form-contacto select:focus,
+.form-contacto textarea:focus {
+    border-color: #6d28d9;
+    outline: none;
+}
+
+/* Botón */
+.btn-enviar {
+    background-color: #6d28d9;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #5b21b6;
+}
+
+/* ========================================= */
+/* Responsive */
+/* ========================================= */
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    section {
+        width: 95%;
+    }
+
+    .form-contacto input,
+    .form-contacto select,
+    .form-contacto textarea {
+        width: 100%;
+    }
+
+    .titulo {
+        font-size: 1.5rem;
+    }
+}
+
+/* ============================= */
+/*      MENÚ DE NAVEGACIÓN      */
+/* ============================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #6d28d9;
+    padding: 15px 30px;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc66;
+}
+
+/* ============================= */
+/*            FOOTER            */
+/* ============================= */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #9f7aea;
+    color: white;
+    margin-top: 40px;
+    border-radius: 20px 20px 0 0;
+}
+
+/* Menú responsive */
+@media (max-width: 600px) {
+    .nav-links {
+        flex-direction: column;
+        background: #6d28d9;
+        padding: 10px;
+        border-radius: 10px;
+    }
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    gap: 25px;   /* ← SEPARA LAS TARJETAS */
+    justify-content: center;
+}
